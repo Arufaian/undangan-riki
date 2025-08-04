@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg" href="assets/icon/logo.svg" />
+    <title>Undangan Pernikahan - Riki & Monik</title>
+    <link rel="stylesheet" href="assets/css/aside_style.css" />
+    <link rel="stylesheet" href="assets/flipdown-master/src/flipdown.css" />
+    <script src="assets/flipdown-master/src/flipdown.js"></script>
+  </head>
+  <body>
+    <audio id="myAudio" autoplay loop>
+      <source src="assets/music/musik.mp3" type="audio/mpeg" />
+    </audio>
+    <button id="playButton" class="moon-button"></button>
+    <section id="sectionBesar">
+      <div class="pembungkus">
+        <p>THE WEDDING OF</p>
+        <h1>Riki & Monik</h1>
+        <p>26 . 08 . 2025</p>
+      </div>
+    </section>
+    <section id="sectionKecil">
+      <div class="cover" id="cover">
+        <img
+          src="assets/images/Foto utama.jpg"
+          alt="pengantin"
+          class="pengantin"
+        />
+        <p class="gowunbatang-bold">The Wedding Of</p>
+        <h1>Riki & Monik</h1>
+        <p class="gowunbatang-bold">26 . 08 . 2025</p>
+      </div>
+      <div class="ayat">
+        <p class="gowunbatang-bold judul appear">Surah Ar-Rum Ayat 21</p>
+        <div class="arab appear">
+          <p>
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+            لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ
+            إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+          </p>
+        </div>
+        <div class="translation appear">
+          <p>
+            "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan
+            pasangan-pasangan untukmu dari jenismu sendiri agar kamu cenderung
+            dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa
+            kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar
+            terdapat tanda-tanda bagi kaum yang berpikir."
+          </p>
+        </div>
+      </div>
+      <div class="mempelai">
+        <img src="assets/images/bismillah.png" alt="Bismillah" class="appear" />
+        <p class="appear">Assalamu'alaikum Warahmatullaahi Wabarakaatuh</p>
+        <p class="desk appear">
+          Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan.
+          Ya Allah semoga ridho-Mu tercurah mengiringi pernikahan kami.
+        </p>
+        <div class="pengantin-pria appear">
+          <h1>Riki</h1>
+          <h3>Riki Adi Setiawan</h3>
+          <p>
+            Putra Ke 2 Dari <br />
+            Bapak Suwono <br />
+            Dan Ibu Sisri
+          </p>
+        </div>
+        <div class="dan appear">---- & ----</div>
+        <div class="pengantin-wanita appear">
+          <h1>Monik</h1>
+          <h3>Asti Monika</h3>
+          <p>
+            Putri Ke 3 Dari <br />
+            Bapak Ratno <br />
+            Dan Ibu Marseh
+          </p>
+        </div>
+      </div>
+      <div class="acara">
+        <div class="resepsi appear">
+          <p class="judul">Resepsi Pernikahan</p>
+          <div class="tanggal">
+            <p class="angka">26</p>
+            <p class="teks">
+              Selasa <br />
+              Agustus <br />
+              2025
+            </p>
+          </div>
+          <p class="garis">------------------</p>
+          <p class="Lokasi">
+            Lokasi Acara : <br />
+            Kediaman Mempelai Pria "Desa Mekarmukti"
+          </p>
+        </div>
+
+        <div
+          id="countdown"
+          style="font-size: 24px; margin-top: 20px; text-align: center"
+        ></div>
+
+        <script>
+          const targetDate = new Date("2025-08-26T00:00:00").getTime();
+
+          const countdownFunc = setInterval(function () {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+              clearInterval(countdownFunc);
+              document.getElementById("countdown").innerHTML =
+                "Acara telah dimulai!";
+              return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+              (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+            const minutes = Math.floor(
+              (distance % (1000 * 60 * 60)) / (1000 * 60)
+            );
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("countdown").innerHTML =
+              "Hitung Mundur ke Acara: " +
+              days +
+              " hari, " +
+              hours +
+              " jam, " +
+              minutes +
+              " menit, " +
+              seconds +
+              " detik";
+          }, 1000);
+        </script>
+      </div>
+      <div class="lokasi">
+        <h1 class="appear">Lokasi Acara</h1>
+        <p class="appear">Desa Mekarmukti</p>
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!4v1754125217661!6m8!1m7!1sIHwfDNRCjAO4ekpxuLtYwg!2m2!1d-5.208729653109108!2d105.4292243090361!3f278.5783877701569!4f-1.012823353365576!5f0.7820865974627469"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+
+        <a
+          href="https://maps.app.goo.gl/B6yYjL93NQf9T1zC8"
+          target="_blank"
+          class="lihatPeta appear"
+          >Lihat Lokasi Acara</a
+        >
+      </div>
+      <div class="galeri" style="margin-bottom: 0px">
+        <h1 class="appear">--- Galeri ---</h1>
+        <div class="img-container appear">
+          <div class="mySlide">
+            <img src="assets/images/Foto utama.jpg" alt="pengantin" />
+          </div>
+          <div class="mySlide">
+            <img src="assets/images/foto 2.jpg" alt="pengantin" />
+          </div>
+          <div class="mySlide">
+            <img src="assets/images/foto 3.jpg" alt="pengantin" />
+          </div>
+          <a class="prev" onclick="plusSlide(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlide(1)">&#10095;</a>
+        </div>
+      </div>
+
+      <div class="rsvp">
+        <h1 class="appear">RSVP & Ucapan</h1>
+        <form id="rsvpForm" class="appear">
+          <label for="name" style="font-size: 20px">Nama:</label>
+          <input type="text" id="name" name="name" required />
+
+          <div>
+            <p class="confirm">Konfirmasi Kehadiran:</p>
+
+            <div class="radio-box">
+              <div class="radio-container">
+                <input
+                  type="radio"
+                  id="yes"
+                  name="attendance"
+                  value="Hadir"
+                  required
+                />
+                <label for="yes">Hadir</label>
+              </div>
+
+              <div class="radio-container">
+                <input
+                  type="radio"
+                  id="no"
+                  name="attendance"
+                  value="Tidak Hadir"
+                  required
+                />
+                <label for="no">Tidak Hadir</label>
+              </div>
+            </div>
+          </div>
+
+          <label for="message" style="font-size: 20px">Ucapan/Doa:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Kirim</button>
+
+          <h2>Daftar Kehadiran & Ucapan</h2>
+          <div id="submittedData"></div>
+        </form>
+      </div>
+      <div class="hadiah" style="margin-top: 50px">
+        <h1 class="appear">-- Hadiah Pernikahan --</h1>
+        <p class="appear">
+          Doa Restu Anda merupakan karunia yang sangat berarti bagi kami. Dan
+          jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado
+          secara cashless.
+        </p>
+        <div class="card appear">
+          <div class="bank">
+            <img src="assets/icon/Dana_logo.png" alt="bri" />
+            <p>
+              082180290091 <br />
+              A/N: Sumarseh
+            </p>
+          </div>
+          <div class="atau">-------- Atau Scan --------</div>
+          <img src="assets/images/qr.jpg" alt="qris" style="width: 80%" />
+        </div>
+      </div>
+      <div class="penutup" id="penutup">
+        <img
+          src="assets/images/Foto utama.jpg"
+          alt="pengantin"
+          class="pengantin"
+        />
+        <p class="gowunbatang-bold">
+          Ungkapan terima kasih yang tulus dari kami apabila
+          Bapak/Ibu/Teman-teman berkenan hadir dan memberikan do’a restu.
+        </p>
+        <p>Wassalamualaikum Warahmatullahi Wabarakatuh</p>
+        <p class="garis">--------------</p>
+        <p class="gowunbatang-bold">Turut berbahagia, segenap keluarga besar</p>
+        <h1>Riki & Monik</h1>
+      </div>
+      <div class="credit">
+        <p>Website by Adi Saputra</p>
+        <div class="contact">
+          <a href="https://wa.me/6285769694781" target="_blank">
+            <img src="assets/icon/WhatsApp.svg" alt="WhatsApp" />
+          </a>
+          <a href="https://instagram.com/luciannn149" target="_blank">
+            <img src="assets/icon/Instagram_logo_2016.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="assets/js/core_script.js"></script>
+</html>
